@@ -1,0 +1,19 @@
+[[services]]
+type = "web"
+name = "aether"
+runtime = "node"
+buildCommand = "npm install && npm run build"
+startCommand = "node server/server.js"
+
+[services.envVars]
+NODE_ENV = "production"
+PORT = "3001"
+DATABASE_URL = { sync = false }
+SESSION_SECRET = { sync = false }
+VITE_DISCORD_CLIENT_ID = { sync = false }
+VITE_DISCORD_CLIENT_SECRET = { sync = false }
+VITE_DISCORD_REDIRECT_URI = { sync = false }
+NOWPAYMENTS_API_KEY = { sync = false }
+NOWPAYMENTS_IPN_SECRET = { sync = false }
+LUARMOR_API_KEY = { sync = false }
+LUARMOR_PROJECT_ID = { sync = false }
